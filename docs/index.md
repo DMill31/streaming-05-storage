@@ -125,7 +125,6 @@ between being an in-store purchase and the usage of discount codes.
 
 Unfortunately, there were no discount codes used in the ten messages that were processed,
 but the consumer is ready for real data that does have discount codes.
-Explain what the Kafka streaming workflow showed you.
 
 Similarly, of the nine messages, only one contained an in-store purchase.
 
